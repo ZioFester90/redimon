@@ -1,0 +1,36 @@
+REDIMON - Una storia di Piazza Redi
+
+Doppio clic su Redimon.html: si apre nel browser e si gioca. Non serve internet.
+Consigliati Chrome o Edge aggiornati.
+
+TASTIERA
+  Frecce o WASD      muoversi
+  Spazio, Invio, E   parlare, scegliere, andare avanti (A)
+  X, Esc             tornare indietro (B)
+  Shift o X tenuto   correre
+  M, P o Tab         menu
+  Q                  girare la visuale
+
+TELEFONO E TABLET
+  Pad a sinistra, tasti a destra. Si puo' anche toccare menu e testi.
+
+CONTROLLER
+  Stick o croce per muoversi, A parla, B torna indietro e corre, Start apre il menu.
+
+SALVATAGGIO
+  Si salva da solo quando cambi zona, e quando vuoi dal menu.
+  Il salvataggio resta nel browser di quel computer: se cambi browser o svuoti
+  i dati del sito, si riparte da capo. Per metterla al sicuro o portarla su un
+  altro computer: Opzioni > Porta via la partita. Di la': Riprendi una partita.
+
+IN LOTTA
+  Il bigne' accanto al nome vuol dire che quel redimon e' gia' nel tuo album.
+
+SE VA A SCATTI
+  Il gioco si alleggerisce da solo. Se non basta: Opzioni > Grafica > Leggera.
+
+DIFFICOLTA'
+  Menu > Opzioni > Sfida: Rilassata, Normale o Tosta. Si cambia quando vuoi.
+
+Gioco di fantasia, fatto per amici. Personaggi e storie sono inventati.
+Mappa di base: (c) OpenStreetMap contributors.
