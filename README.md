@@ -32,7 +32,11 @@ Il gioco è interamente in italiano.
 
 La partita si salva da sola nel browser. Da **Opzioni** puoi scaricarla con "Porta via la partita" e continuarla su un altro computer o telefono con "Riprendi una partita".
 
-Per giocare senza internet scarica `Redimon.html` dalla [pagina delle versioni](https://github.com/ZioFester90/redimon/releases/latest) e aprilo con doppio clic.
+Sul telefono puoi metterlo nella schermata Home: diventa un'app, si apre anche senza internet e **si aggiorna da sola**.
+
+Mai giocato a niente del genere? Il gioco spiega le cose una alla volta, quando servono, e nel menu c'è una Guida.
+
+Se preferisci un file, scarica `Redimon.html` dalla [pagina delle versioni](https://github.com/ZioFester90/redimon/releases/latest) e aprilo con doppio clic.
 
 ## In English
 

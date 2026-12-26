@@ -23,6 +23,15 @@ SALVATAGGIO
   i dati del sito, si riparte da capo. Per metterla al sicuro o portarla su un
   altro computer: Opzioni > Porta via la partita. Di la': Riprendi una partita.
 
+SE E' LA PRIMA VOLTA
+  Il gioco spiega le cose una alla volta, quando servono.
+  Per rileggerle: menu > Guida. Per toglierle: Opzioni > Consigli.
+
+SUL TELEFONO, COME UN'APP
+  Apri https://ziofester90.github.io/redimon/gioca/ e dal menu del browser
+  scegli "Aggiungi a schermata Home". Le versioni nuove arrivano da sole.
+  Il file Redimon.html invece non si aggiorna: va riscaricato.
+
 IN LOTTA
   Il bigne' accanto al nome vuol dire che quel redimon e' gia' nel tuo album.
 
