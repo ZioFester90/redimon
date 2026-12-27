@@ -9,13 +9,15 @@ TASTIERA
   X, Esc             tornare indietro (B)
   Shift o X tenuto   correre
   M, P o Tab         menu
-  Q                  girare la visuale
+  Q e R              girare la visuale, uno per verso
 
 TELEFONO E TABLET
-  Pad a sinistra, tasti a destra. Si puo' anche toccare menu e testi.
+  Pad a sinistra, tasti a destra. I due tasti con la freccia tonda girano
+  la visuale, uno per verso. Si puo' anche toccare menu e testi.
 
 CONTROLLER
-  Stick o croce per muoversi, A parla, B torna indietro e corre, Start apre il menu.
+  Stick o croce per muoversi, A parla, B torna indietro e corre, Start apre il menu,
+  RB e LB girano la visuale.
 
 SALVATAGGIO
   Si salva da solo quando cambi zona, e quando vuoi dal menu.
