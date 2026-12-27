@@ -1,6 +1,6 @@
 // Keeps the whole game on the device: it opens at once, also without internet, and a new version is fetched behind the scenes.
 // Every release has its own number here, so the browser notices by itself that something changed.
-const V='2026-12-27-dc8405',/* fingerprint of the page */H='edd09865c494e7ad1c147da8e4c4f7760f3d21a6303f59a4e0c4a817e278432d',C='redimon-'+V,EXTRA=['manifest.webmanifest','../img/icona-192.png','../img/icona-512.png'];
+const V='2026-12-27-b3ac7c',/* fingerprint of the page */H='73a474be271fa00fb7b825094b859ff1d9ae1c18e310173ed7d01995c0755d96',C='redimon-'+V,EXTRA=['manifest.webmanifest','../img/icona-192.png','../img/icona-512.png'];
 self.addEventListener('install',e=>e.waitUntil((async()=>{
  // the number in the address goes past any older copy kept along the way; the page must really be the new one
  const r=await fetch('index.html?v='+V,{cache:'reload'});if(!r.ok)throw new Error('page '+r.status);const t=await r.arrayBuffer(),h=[...new Uint8Array(await crypto.subtle.digest('SHA-256',t))].map(b=>b.toString(16).padStart(2,'0')).join('');if(h!=H)throw new Error('not the page of this version, or only a part of it');
