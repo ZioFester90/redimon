@@ -13,7 +13,8 @@ TASTIERA
 
 TELEFONO E TABLET
   Pad a sinistra, tasti a destra. I due tasti con la freccia tonda girano
-  la visuale, uno per verso. Si puo' anche toccare menu e testi.
+  la visuale, uno per verso. Nei menu si usano
+  gli stessi. Oppure col dito: il primo tocco fa leggere, il secondo sceglie.
 
 CONTROLLER
   Stick o croce per muoversi, A parla, B torna indietro e corre, Start apre il menu,

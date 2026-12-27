@@ -29,6 +29,7 @@ Il gioco è interamente in italiano.
 | Tornare indietro | X o Esc | B | B |
 | Correre | Shift | Tieni B | Tieni B |
 | Menu | M | In alto a destra | Start |
+| Scorrere i menu | Frecce | Lo stesso pad, oppure un tocco per leggere e due per scegliere | Levetta o croce |
 | Girare la visuale, uno per verso | Q e R | I due tasti tondi in alto a destra | RB e LB |
 
 La partita si salva da sola nel browser. Da **Opzioni** puoi scaricarla con "Porta via la partita" e continuarla su un altro computer o telefono con "Riprendi una partita".
